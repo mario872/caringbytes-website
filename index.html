@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json"/>
+    <link rel="icon" type="image/x-icon" href="assets/images/Caringbytes Square Logo 512.png">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Caringbytes</title>
+  </head>
+  <body>
+    <header w3-include-html="html/header.html" style="width:100%;"></header>
+    <main style="background-color: var(--cb-green);">
+      <h1 style="background-color: var(--cb-dark-blue); margin: 0px;">Caringbytes</h1>
+      <div class="grid-item-holder grid-item-holder-top">
+        <div class="grid-item" style="margin-top: 0;">
+          <img src="assets/images/Caringbytes-Logo.png" alt="The Caringbytes Logo" style="height: 150px; display: block; margin: 10px auto; margin-bottom: 0px; object-fit: cover;">
+        </div>
+        <div class="grid-item" style="margin: 5px;">
+          <p id="caringbytes-description-text" class="font-medium">Caringbytes is the Caringbah High School Coding club, run in TF.15 on Mondays at lunch. Come and hang out with other coders who are just as <s id="insane-text" onmouseover="document.getElementById('insane-text').style.display = 'none';">obsessed</s> interested in coding as you are. </p>
+        </div>
+      </div>
+      <div class="grid-item-holder grid-item-holder-middle">
+        <div class="grid-item" style="display: block; margin: auto 2px;">
+          <p class="quote-medium">- - -</p>
+          <q class="quote-medium" style="display:block;">It [Caringbytes] is an excellent opportunity for those who share a passion for coding to get together and discuss personal projects, work on a current club project or even learn to code from scratch! (no pun intended)</q>
+          <p class="quote-medium" style="font-size: 1.5em;">Caringbytes Discord</p>
+          <p class="quote-medium">- - -</p>
+        </div>
+        <div class="grid-item" style="text-align: center;">
+          <img src="assets/images/first-meme.jpg" alt="A meme that comments on the mind of a coder" style="display: block; width: 320px; margin: 10px auto; border: 4px solid var(--cb-red-dark)">
+        </div>
+      </div>
+      <div style="width: 100vw; background-color: var(--cb-green); padding: 2vh 0px;">
+        <img src="assets/images/carousel-photos/classroom.jpg" alt="An image of Caringbytes participating in the Cupcake Competition" style="width: 98vw; height: 500px; display: block; margin: auto auto; object-fit: cover; border: 4px solid var(--cb-green-dark)">
+      </div>
+    </main>
+    <script src="js/main.js"></script>
+    <script>
+      includeHTML();
+    </script>
+  </body>
+</html>
